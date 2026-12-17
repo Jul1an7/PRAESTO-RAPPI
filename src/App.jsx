@@ -123,7 +123,7 @@ export default function App() {
     <div className={`page${chatOpen ? ' wide' : ''}`}>
       <header className="top">
         <div>
-          <span className="brand">rappi · operaciones</span>
+          <span className="brand">praesto · rappi operaciones</span>
           <h1>Disponibilidad De Tiendas</h1>
           <ul className="subtitle">
             <li>Tiendas visibles en la plataforma.</li>

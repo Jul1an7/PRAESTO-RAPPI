@@ -1,4 +1,4 @@
-# Pulso · Disponibilidad de tiendas Rappi (prueba AI Interns)
+# PRAESTO · Disponibilidad de tiendas Rappi (prueba AI Interns)
 
 Dashboard + chatbot sobre el histórico de **tiendas visibles** en la plataforma
 (`synthetic_monitoring_visible_stores`, una medición cada 10 s, 1 al 11 de febrero de 2026, hora de Bogotá).
